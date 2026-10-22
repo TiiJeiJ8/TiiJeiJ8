@@ -40,25 +40,3 @@ Github Stats
      align="center" alt="Stats" height="300rpx" />
  </picture>
 </p>
-
-<br/>
-
-<table>
-  <tr>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TiiJeiJ8&theme=xcode&bg_color=FF000000&hide_border=true" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TiiJeiJ8&theme=xcode&bg_color=FF000000&color=000000&hide_border=true" />
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=TiiJeiJ8&theme=xcode&bg_color=FF000000&hide_border=true" />
-      </picture>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=TiiJeiJ8&theme=nord" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=TiiJeiJ8&theme=flat" />
-    <img src="https://github-profile-trophy.vercel.app/?username=TiiJeiJ8" />
-  </picture>
-</p>
