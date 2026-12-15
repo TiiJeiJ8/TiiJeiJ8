@@ -40,3 +40,12 @@ Github Stats
      align="center" alt="Stats" height="300rpx" />
  </picture>
 </p>
+
+<p align="center">
+  
+<picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=TiiJeiJ8&theme=github-dark" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=TiiJeiJ8&theme=github-light" alt="GitHub streak" height="170" />
+  </picture>
+</p>
