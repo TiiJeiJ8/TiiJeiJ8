@@ -69,8 +69,9 @@ I enjoy turning ideas into practical software, exploring how things work under t
 <div align="center">
 
 <a href="https://github.com/TiiJeiJ8">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=TiiJeiJ8&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=dracula" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=TiiJeiJ8&show_icons=true&include_all_commits=true&rank_icon=default&hide_border=true&theme=dracula" />
 </a>
+
 <a href="https://github.com/TiiJeiJ8">
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TiiJeiJ8&layout=donut&langs_count=6&hide_border=true&theme=dracula" />
 </a>
