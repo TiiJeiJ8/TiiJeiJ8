@@ -13,9 +13,7 @@
 
 ## About Me
 
-I'm an **Information Security** student with a strong interest in software engineering, computer systems, and artificial intelligence.
-
-I enjoy turning ideas into practical software, exploring how things work under the hood, and learning through building real-world projects.
+Majoring in **Information Security**. Enjoying turning ideas into practical software, exploring how things work under the hood, and learning through building real-world projects.
 
 - Currently focusing on **C++ and Python**, while exploring **Rust**.
 - Interested in **Software Engineering, Information Security, Artificial Intelligence, and Graph Learning**.
