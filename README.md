@@ -19,8 +19,6 @@ Majoring in **Information Security**. Enjoying turning ideas into practical soft
 - Interested in **Software Engineering, Information Security, Artificial Intelligence, and Graph Learning**.
 - I enjoy building practical software, exploring new technologies, and turning ideas into working solutions.
 
----
-
 ## Tech Stack
 
 <table>
@@ -59,8 +57,6 @@ Majoring in **Information Security**. Enjoying turning ideas into practical soft
     </td>
   </tr>
 </table>
-
----
 
 ## GitHub Statistics
 
